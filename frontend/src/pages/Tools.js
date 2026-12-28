@@ -52,7 +52,7 @@ export default function Tools() {
               jewelry directly through our parent store, Angel Diamond Inc.
             </p>
             <a
-              href="https://angeldiamondinc.com"
+              href="https://angeldiamondinc.jewelershowcase.com/browse/tools-and-supplies/gemological-tools/"
               target="_blank"
               rel="noopener noreferrer"
               style={{
