@@ -40,5 +40,9 @@
   "proxy": "http://localhost:5000",
   "devDependencies": {
     "playwright": "^1.61.1"
+  },
+"overrides": {
+    "websocket-driver": "^0.8.0",
+    "cross-spawn": "^7.1.0"
   }
 }
